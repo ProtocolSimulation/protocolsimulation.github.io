@@ -5,7 +5,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-222222?logo=github)
 
-Official website repository of **Protocol Simulation**, an independent mobile game development studio specializing in automotive simulation and driving games for Android.
+Official website repository of **Protocol Simulation**, a mobile game development studio specializing in automotive simulation and driving games for Android.
 
 ## About Protocol Simulation
 
@@ -60,25 +60,25 @@ The website uses a lightweight, dependency-free static architecture with shared 
 
 ```text
 protocolsimulation.github.io/
-├── about/                    # Studio and technology stack
-├── assets/                   # Shared styling, scripts and visual assets
-├── blog/                     # Player guides
-├── contact-us/               # Contact route compatibility
-├── games/                    # Catalogue and individual game pages
-├── news/                     # Game updates
-├── privacy-policy/           # Privacy route compatibility
-├── ProtocolGamesWebsite/     # Legacy URL compatibility
-├── published-games/          # Catalogue route compatibility
-├── support/                  # Player support
-├── tools/                    # Website maintenance utilities
-├── index.html                # Homepage
-├── privacy-policy.html       # Privacy policy
-├── favicon.png               # Browser icon
-├── favicon.ico               # Browser icon fallback
-├── app-ads.txt               # Authorized advertising sellers
-├── 404.html                  # Custom error page
-├── .nojekyll                 # Static hosting configuration
-└── README.md                 # Repository documentation
+├── about/
+├── assets/
+├── blog/
+├── contact-us/
+├── games/
+├── news/
+├── privacy-policy/
+├── ProtocolGamesWebsite/
+├── published-games/
+├── support/
+├── tools/
+├── index.html
+├── privacy-policy.html
+├── favicon.png
+├── favicon.ico
+├── app-ads.txt
+├── 404.html
+├── .nojekyll
+└── README.md
 ```
 
 ## Deployment
@@ -104,4 +104,4 @@ For gameplay inquiries, technical support, business inquiries or privacy-related
 
 ---
 
-**Protocol Simulation** — Independent Mobile Game Development Studio.
+**Protocol Simulation**
